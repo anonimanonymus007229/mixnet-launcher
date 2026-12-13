@@ -62,7 +62,7 @@ impl Launcher {
                             a.open_dialog(DialogKind::Edit(id), window, cx);
                         })))
                     .child(icon_button("delete-instance", "trash")
-                        .hover(|s| s.bg(rgb(0x3b2525)))
+                        .hover(|s| s.bg(rgb(c::DANGER_PLATE)))
                         .on_click(cx.listener(|a, _, window, cx| {
                             let id = a.state.selected.clone();
                             a.open_dialog(DialogKind::Delete(id), window, cx);

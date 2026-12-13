@@ -48,7 +48,13 @@ pub fn button(
         .cursor_pointer()
         .bg(rgb(if primary { c::ACCENT } else { c::PLATE }))
         .text_color(rgb(if primary { c::PAGE } else { c::INK }))
-        .hover(move |s| s.bg(rgb(if primary { 0xb0a0ff } else { 0x2a2d39 })))
+        .hover(move |s| {
+            s.bg(rgb(if primary {
+                c::ACCENT_HOVER
+            } else {
+                c::PLATE_HOVER
+            }))
+        })
         .child(
             svg()
                 .path(format!("icons/{glyph}.svg"))

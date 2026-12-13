@@ -291,7 +291,7 @@ impl Render for LogView {
                                         point(bounds.left() + left, y),
                                         size(right - left, px(LINE_HEIGHT)),
                                     ),
-                                    rgba(0x9a86ff60),
+                                    rgba(c::ACCENT_SELECTION),
                                 ));
                             }
                             let _ = line.shaped.paint(

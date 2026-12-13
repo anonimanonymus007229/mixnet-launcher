@@ -83,7 +83,7 @@ impl Launcher {
                         a.dialog = None; a.error = None; cx.notify();
                     })))
                     .child(button("confirm-delete", "Delete instance", "trash", true)
-                        .bg(rgb(c::DANGER)).hover(|s| s.bg(rgb(0xff9585)))
+                        .bg(rgb(c::DANGER)).hover(|s| s.bg(rgb(c::DANGER_HOVER)))
                         .on_click(cx.listener(move |a, _, _, cx| a.confirm_delete(button_id.clone(), cx))))))
             .into_any_element()
     }
